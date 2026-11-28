@@ -24,4 +24,6 @@ Currently, I'm focusing on web development, learning software engineering fundam
 - Improving my coding practices through real-world projects
 
 > Still learning, still building, and always curious about what's happening behind the code.
+>
+> http://linkedin.com/in/muhammad-fahrezi-nasution-0205a1394/
 
