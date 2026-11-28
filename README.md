@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Fahrezi 👋
 
-<!--
-**mhdfahrezinast-sudo/mhdfahrezinast-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Engineering student who enjoys exploring how things work, solving problems, and turning ideas into real applications.
 
-Here are some ideas to get you started:
+Currently, I'm focusing on web development, learning software engineering fundamentals, and building projects to improve my technical skills. I enjoy debugging, understanding the logic behind a system, and figuring out why something doesn't work as expected.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🎓 Software Engineering student
+- 💻 Currently learning Web Development & Software Engineering
+- 🔍 Interested in debugging, problem-solving, and exploring how systems work
+- 🌱 Continuously learning and building projects to improve my skills
+- 🎯 Working towards becoming a Software Engineer
+
+### 🛠️ Tech Stack
+- **Languages:** PHP, Java
+- **Web:** HTML, CSS, JavaScript
+- **Database:** MySQL, PostgreSQL, MongoDB
+- **Tools & Frameworks:** Laravel, Git, GitHub
+
+### 📌 Current Focus
+- Building web applications with Laravel
+- Learning backend development and API integration
+- Exploring database design and system architecture
+- Improving my coding practices through real-world projects
+
+> Still learning, still building, and always curious about what's happening behind the code.
+
